@@ -1,0 +1,686 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html,
+body {
+    font-family: sans-serif;
+    height: auto;
+    width: 100%;
+    background-color: skyblue;
+    min-height: 100vh;
+    background: linear-gradient(320deg,
+            #a1d9f0,
+            /* sky blue */
+            #cee284,
+            /* green */
+            /* #ec99c3 */
+            /* pink */
+        );
+    background-size: 600% 600%;
+    animation: gradientAnimation 3s ease infinite;
+}
+
+@keyframes gradientAnimation {
+    0% {
+        background-position: 0% 50%;
+    }
+
+    50% {
+        background-position: 100% 50%;
+    }
+
+    100% {
+        background-position: 0% 50%;
+    }
+}
+
+.navbar {
+    width: 100%;
+    height: 5vh;
+    color: black;
+    display: flex;
+    align-items: center;
+    justify-content: space-evenly;
+    /* background-color: greenyellow; */
+    padding: 50px;
+    position: fixed;
+    z-index: 10000000000;
+    background-color: rgba(0, 0, 0, 0.034);
+}
+
+.icon-1 {
+    font-size: 30px;
+    display: flex;
+    color: black;
+}
+
+
+.navbar ul {
+    display: flex;
+    gap: 30px;
+    list-style: none;
+
+}
+
+.navbar ul li a {
+    color: black;
+    text-decoration: none;
+    font-size: 18px;
+    font-weight: 40px;
+}
+
+.navbar .icon-2 {
+    font-size: 30px;
+    gap: 20px;
+    padding: 10px;
+    margin: 50px;
+    justify-content: space-between;
+    display: flex;
+}
+
+/* Hero section start */
+.hero-section {
+    width: 100%;
+    height: 90vh;
+    display: flex;
+    align-items: center;
+    justify-content: space-evenly;
+    flex-wrap: wrap;
+    padding: 10px 0;
+}
+
+.hero-section .image img {
+    width: 75%;
+    padding: 40px;
+
+
+}
+
+.text {
+    width: 45%;
+    /* gap: 30px; */
+    justify-content: space-evenly;
+    align-items: center;
+
+}
+
+.text h1 {
+    font-size: 40px;
+    line-height: 80px;
+}
+
+.text h2 {
+    font-size: 40px;
+    color: green;
+    line-height: 60px;
+}
+
+.text p {
+    font-size: 20px;
+    line-height: 30px;
+
+}
+
+.text button {
+    background-color: green;
+    color: white;
+    border-radius: 5px;
+    outline: none;
+    margin: 5px;
+    padding: 8px;
+    border: none;
+    line-height: 25px;
+    font-size: 20px;
+    /* gap: 30px; */
+
+}
+
+.icon-3 {
+    line-height: 40px;
+    color: green;
+    font-size: 30px;
+    /* background-color: green; */
+}
+
+/* @media (max-width: 576px) {
+    .hero-section {
+        width: 100%;
+        height: auto;
+    }
+
+    .hero-section .image img {
+    width: 100%;
+    height: 70vh;
+    padding-top: 80px;
+} */
+
+
+
+
+
+/* Hero section end */
+/* Card section section */
+.card-section {
+    display: flex;
+    justify-content: space-evenly;
+    background-color: rgb(4, 4, 56);
+    color: white;
+    font-size: medium;
+    padding: 70px;
+    gap: 20px;
+    flex-wrap: wrap;
+    width: 100%;
+    flex-direction: column;
+
+}
+
+
+.card-section .card1 h1 {
+    font-size: 25px;
+    margin-bottom: 5px;
+    font-weight: normal;
+
+}
+
+.card-section .card1 h1 span {
+    color: rgb(1, 182, 1);
+    font-weight: normal;
+    font-size: 16px;
+    margin: 0px 5px 5px 0px;
+}
+
+.card-section .card1 p {
+    font-size: 15px;
+    line-height: 30px;
+    color: gray;
+}
+
+/* 
+ @media (max-width: 768px) {
+.card-section {
+    width: 100%;
+    height: auto;
+
+}
+.card-section .card1  {
+
+    margin-bottom: 20px;
+    font-weight: normal;
+}
+}   */
+/* about section start */
+.about-section {
+    height: 85vh;
+    width: 100%;
+    flex-wrap: wrap;
+    padding: 10px;
+    background-color: skyblue;
+    align-items: center;
+    display: flex;
+    justify-content: space-evenly;
+    gap: 40px;
+    color: white;
+}
+
+.about-section .text2 {
+    width: 45%;
+}
+
+.about-section .text2 h3 {
+    color: green;
+    padding: 10px;
+    font-weight: normal;
+}
+
+.about-section .text2 h1 {
+    padding: 10px;
+    font-size: 40px;
+    color: black;
+
+}
+
+.about-section .text2 p {
+    padding: 10px;
+    font-size: 20px;
+    color: rgb(95, 89, 89);
+    line-height: 30px;
+
+}
+
+.about-section .text2 button {
+    margin: 30px 0px 0px 10px;
+    background-color: green;
+    color: white;
+    padding: 15px;
+    font-size: 16px;
+    border: none;
+    border-radius: 5px;
+}
+
+.about-section .image img {
+    width: 100%;
+    border-radius: 20px;
+
+}
+
+.about-section img {
+    width: 45%;
+
+}
+
+/* @media (max-width: 576px) {
+    .about-section {
+    height: auto;
+    width: 100%;
+    
+}
+.about-section .text2 {
+    width: 90%;
+}
+ } */
+
+/* about-section end */
+
+/* <!-- services section Start -->  */
+.cardsection {
+    width: 100%;
+}
+
+.tittle-text {
+    text-align: center;
+    padding-top: 40px;
+}
+
+
+.tittle-text h3 span {
+    color: green;
+    font-weight: normal;
+
+}
+
+.tittle-text h1 {
+    font-weight: normal;
+    padding: 20px;
+    font-size: 40px;
+}
+
+
+
+.cards-detail {
+    display: flex;
+    flex-wrap: wrap;
+    width: 100%;
+    margin: auto;
+    justify-content: space-evenly;
+}
+
+.card {
+    width: 350px;
+    margin: 15px 0px;
+}
+
+
+.cards-image {
+
+    position: relative;
+    width: 100%;
+    border-radius: 5px;
+}
+
+.card .cards-image img {
+    width: 100%;
+    height: 100%;
+    border: none;
+    border-radius: 15px;
+}
+
+.cards-text {
+    background-color: rgba(0, 0, 0, 0.459);
+    position: absolute;
+    bottom: 3px;
+    width: 100%;
+    height: 40%;
+    padding: 10px;
+    color: white;
+    border-bottom-left-radius: 15px;
+    border-bottom-right-radius: 15px;
+}
+
+.cards-text h2 {
+    text-align: center;
+    font-weight: normal;
+    margin: 10px;
+
+}
+
+/* @media (max-width: 576px) {
+    .cardsection {
+    height: auto;
+    width: 100%;
+    
+}
+.cards-detail {
+
+    width: 100%;
+    height: auto;
+
+}
+
+ } */
+
+
+/* bussiness section start */
+.bussiness {
+    width: 100%;
+    display: flex;
+    justify-content: space-evenly;
+    background-color: rgb(4, 4, 56);
+    color: white;
+    padding: 80px;
+    height: 40vh;
+    justify-content: center;
+    align-items: center;
+    line-height: 30px;
+    text-align: center;
+
+}
+
+.bussiness .text4 h2 {
+    color: green;
+    justify-items: center;
+    line-height: 20px;
+    padding: 20px 20px;
+    font-size: medium;
+    align-items: center;
+}
+
+.bussiness .text4 h1 {
+    color: white;
+    font-size: 40px;
+    padding-bottom: 20px;
+
+    line-height: 50px;
+}
+
+.bussiness .text4 p {
+    color: white;
+    font-size: 15px;
+}
+
+.bussiness .text4 .btn button {
+    color: white;
+    background-color: green;
+    justify-content: center;
+    padding: 15px;
+    border: none;
+    outline: none;
+    align-items: center;
+    font-size: 18px;
+    margin-top: 10px;
+    border-radius: 8px;
+}
+
+/* @media (max-width: 576px) {
+    .bussiness {
+    height: auto;
+    width: 100%;
+    
+}
+
+ } */
+
+/* bussiness section end */
+
+/* average section start */
+
+.average {
+    width: 100%;
+    background-color: white;
+    display: flex;
+    height: 60vh;
+}
+
+
+.average h2 {
+    font-size: 40px;
+    padding: 30px;
+    display: flex;
+    text-align: center;
+}
+
+.average .logo {
+    display: flex;
+    flex-wrap: wrap;
+    width: 100%;
+    margin: auto;
+    text-align: center;
+}
+
+.average .logo img {
+    width: 130px;
+    margin: 20px 30px;
+}
+
+/* @media (max-width: 576px) {
+.average .logo {
+    width: 100%;
+    height: auto;
+
+}
+.average .logo img {
+    width: 90px;
+    margin: 20px 30px;
+} */
+
+
+
+.average .average-detail {
+    display: flex;
+}
+
+.average .average-detail .html {
+    display: flex;
+}
+
+.average .average-detail .html .gray {
+    width: 200px;
+    height: 10px;
+    background-color: gray;
+}
+
+.average .average-detail .html .gray .green {
+    width: 70%;
+    height: 100%;
+    background-color: green;
+}
+
+.average1 {
+    padding: 40px;
+}
+
+/* <!-- percentage section Start --> */
+
+.percentage {
+    display: flex;
+    flex-wrap: wrap;
+    width: 100%;
+    color: white;
+    text-align: center;
+    height: 20vh;
+    color: green;
+    background-color: green;
+    justify-content: space-evenly;
+    padding: 40px;
+
+}
+
+.awards h1 {
+    text-align: center;
+    justify-content: center;
+    padding: 20px;
+    color: white;
+}
+
+.percentage .awards p {
+    color: white;
+}
+
+.text5 {
+    background-color: rgb(4, 4, 56);
+    align-items: center;
+    height: 20vh;
+    text-align: center;
+    padding-top: 50px;
+    color: white;
+
+}
+
+.text5 h4 {
+    color: green;
+    padding-bottom: 20px;
+    font-size: 20px;
+    color: white;
+
+}
+
+.text5 h2 {
+    color: white;
+    font-size: 30px;
+
+}
+
+/* @media (max-width: 576px) {
+.percentage {
+
+    width: 100%;
+
+    height: auto;
+
+
+}
+
+ } */
+
+/*  image section Start */
+.picture {
+    width: 100%;
+
+
+}
+
+.image1 {
+    display: flex;
+     /* flex-wrap: wrap; */
+
+    
+    
+}
+.picture .image1 .image {
+    width: 30%;
+    display: flex;
+    height: auto;
+}
+
+.picture .image1 .image .second {
+    width: 25%;
+    height: auto;
+
+}
+
+/* @media (max-width: 576px) {
+.picture .image1 img {
+    width: 100%;
+}
+.picture{
+    width: 100%;
+    height: auto;
+}
+
+ }  */
+/* image section :end */
+
+/*  footer section start */
+.footer-text {
+    display: flex;
+    flex-wrap: nowrap;
+
+    justify-content: space-evenly;
+    background-color: rgba(167, 26, 167, 0.678);
+    height: auto;
+    padding: 60px;
+}
+
+.footer-text .text1 {
+    padding: 30px;
+    text-align: center;
+}
+
+.footer-text .text1,
+.footer-text .text2,
+.footer-text .text3,
+.footer-text .text4 {
+    width: 300px;
+    text-align: center;
+    color: white;
+
+}
+
+.footer-text .text2 ul li {
+    text-decoration: none;
+    list-style: none;
+    line-height: 30px;
+}
+
+.icon-3 {
+    color: white;
+
+}
+
+.footer-text .text1 p,
+.footer-text .text2 p,
+.footer-text .text3 p,
+.footer-text .text4 p {
+    line-height: 30PX;
+}
+
+.footer-text .text1 h4,
+.footer-text .text2 h4,
+.footer-text .text3 h4,
+.footer-text .text4 h4 {
+    font-weight: normal;
+}
+
+.line {
+    padding: 20px;
+    background-color: rgba(167, 26, 167, 0.678);
+    text-align: center;
+    color: white;
+}
+
+/* @media (max-width: 576px) {
+.footer-text {
+    
+    width: 100%;
+   
+    height: auto;
+    
+} 
+.footer-text .text1,
+.footer-text .text2,
+.footer-text .text3,
+.footer-text .text4 {
+    width: 95%;
+    text-align: left;
+    margin-top: 30px;
+
+}
+
+.footer-text .text2 ul {
+    display: flex;
+    gap: 20px;
+    padding-top: 20px;
+} */
+ 
